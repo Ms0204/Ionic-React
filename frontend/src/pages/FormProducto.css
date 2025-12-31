@@ -1,0 +1,26 @@
+.form-container {
+  padding: 20px;
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.form-container ion-item {
+  margin-bottom: 15px;
+  border-radius: 8px;
+  --border-style: solid;
+}
+
+.form-container ion-item:last-of-type {
+  margin-bottom: 30px;
+}
+
+.button-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.button-container ion-button {
+  margin: 0;
+}
